@@ -1,5 +1,5 @@
 {
-  "name": "memory-engine",
+  "name": "@paritosh31/memory-engine",
   "version": "0.1.0",
   "description": "A standalone, framework-agnostic semantic memory engine and TypeScript SDK for intelligent ingestion, hybrid retrieval, and forgetting-curve resurfacing.",
   "main": "dist/src/index.js",

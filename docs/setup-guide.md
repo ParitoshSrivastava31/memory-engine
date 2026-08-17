@@ -39,11 +39,11 @@ Before starting, ensure you have:
 Install the package into your project:
 
 ```bash
-npm install memory-engine
+npm install @paritosh31/memory-engine
 # or
-yarn add memory-engine
+yarn add @paritosh31/memory-engine
 # or
-pnpm add memory-engine
+pnpm add @paritosh31/memory-engine
 ```
 
 ### Optional PostgreSQL Driver

@@ -2,6 +2,7 @@
 
 > **A standalone, framework-agnostic semantic memory engine and TypeScript SDK for intelligent ingestion, hybrid retrieval, and forgetting-curve resurfacing.**
 
+[![npm version](https://img.shields.io/npm/v/@paritosh31/memory-engine.svg?style=flat&color=CB3837)](https://www.npmjs.com/package/@paritosh31/memory-engine)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-blue)](https://www.typescriptlang.org/)
 [![PostgreSQL & pgvector](https://img.shields.io/badge/PostgreSQL-pgvector-336791)](https://github.com/pgvector/pgvector)
@@ -26,12 +27,12 @@ Every "save for later" feature turns into a digital graveyard because:
 
 ### Installation
 ```bash
-npm install memory-engine
+npm install @paritosh31/memory-engine
 ```
 
 ### 5-Line Usage
 ```typescript
-import { MemoryEngine } from "memory-engine";
+import { MemoryEngine } from "@paritosh31/memory-engine";
 
 const engine = new MemoryEngine();
 
