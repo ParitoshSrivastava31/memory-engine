@@ -150,4 +150,4 @@ npm run benchmark
 ---
 
 ## 📄 License
-MIT © [Paritosh (Golden_IRIS)](https://github.com/ParitoshSrivastava31)
+MIT © [Paritosh Srivastava](https://github.com/ParitoshSrivastava31)
